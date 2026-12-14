@@ -24,6 +24,10 @@ Connect WeChat through WeFlow, pick one contact and one year, and turn your conv
 
 The current interface and detailed walkthrough are in Chinese. [Open the step-by-step guide](GUIDE.md)
 
-## WeFlow
+## 致谢与第三方许可 | WeFlow Credits and License
 
-The bundle includes the original WeFlow 5.1.0 installer from the linked release, with attribution and its CC BY-NC-SA 4.0 license. [WeFlow 5.1.0 release](https://github.com/mjkyleo/weflow/releases/tag/v5.1.0) · [Original project](https://github.com/hicccc77/WeFlow)
+感谢 **WeFlow 原作者 cc（hicccc77）及项目贡献者**。星遇通过 WeFlow 提供的本机 HTTP API 读取用户选中的微信单聊，使用这些记录生成年度图表和年鉴。 [WeFlow 原项目](https://github.com/hicccc77/WeFlow)
+
+Windows 组合包附带 `mjkyleo/weflow` 发布的 **WeFlow 5.1.0 x64 安装程序**，安装程序原样收录。WeFlow 部分适用 **CC BY-NC-SA 4.0**，完整许可和版本来源见包内 `WeFlow/LICENSE.txt` 与 `WeFlow/版本与许可.txt`。 [安装程序发布页](https://github.com/mjkyleo/weflow/releases/tag/v5.1.0) · [许可全文](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+Thanks to **cc (hicccc77) and the WeFlow contributors**. Relory uses WeFlow’s local HTTP API to read a selected one-on-one WeChat conversation and turn it into a yearbook. The Windows bundle includes the unmodified WeFlow 5.1.0 x64 installer from `mjkyleo/weflow`, with attribution and the CC BY-NC-SA 4.0 license in the `WeFlow` folder. [Original project](https://github.com/hicccc77/WeFlow) · [Installer release](https://github.com/mjkyleo/weflow/releases/tag/v5.1.0)
